@@ -175,6 +175,21 @@ ORDER BY age LIMIT 3;</code></pre>
                 <div class="project-grid">
                     <article class="project">
                         <div class="project-top">
+                            <h3>pacekeeper</h3>
+                            <a class="project-link" href="https://www.npmjs.com/package/@iebraheem/pacekeeper" target="_blank" rel="noopener" aria-label="pacekeeper on npm">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                            </a>
+                        </div>
+                        <p class="project-summary">Open-source npm package that paces outgoing API calls so a program stays under a service's rate limit instead of getting <code>429</code>s. Published as <a href="https://www.npmjs.com/package/@iebraheem/pacekeeper" target="_blank" rel="noopener"><code>@iebraheem/pacekeeper</code></a> (<a href="https://github.com/i-ebraheem/pacekeeper" target="_blank" rel="noopener">source</a>).</p>
+                        <ul class="project-points">
+                            <li>Exact rolling-window and concurrency limits per key (usually per API host), with priorities, cancellation, per-call timeouts and bounded queues.</li>
+                            <li>Pauses a key on <code>Retry-After</code> or when <code>RateLimit</code> / <code>X-RateLimit-*</code> headers show the quota is used up. Built-in detectors for <code>fetch</code> and axios.</li>
+                            <li>Zero runtime dependencies, ESM + CommonJS with types, runs on Node, Deno, Bun and browsers. 210 tests including property-based tests, released from CI with npm provenance.</li>
+                        </ul>
+                        <ul class="tags"><li>TypeScript</li><li>npm package</li><li>Rate limiting</li><li>Concurrency</li></ul>
+                    </article>
+                    <article class="project">
+                        <div class="project-top">
                             <h3>db_engine</h3>
                             <a class="project-link" href="https://github.com/i-ebraheem/db_engine" target="_blank" rel="noopener" aria-label="db_engine on GitHub">
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>

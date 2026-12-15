@@ -80,7 +80,7 @@
     \Needspace*{6\baselineskip}%
     \textbf{#1} {\color{muted}|} \href{#3}{#2} \hfill {\color{muted}#5}\\
     {\small\color{muted}#4}\par}
-\newcommand{\gap}{\vspace{7pt}}
+\newcommand{\gap}{\vspace{4pt}}
 
 % =====================================================================
 % Phone number lives in private.tex (git-ignored) so it never reaches the public repo.
@@ -173,6 +173,16 @@ Clean / Onion Architecture, Modular Monolith, Role-Based Access Control (RBAC)\\
 % ---------------------------- Projects -------------------------------
 \section{Projects}
 
+\project{pacekeeper: Rate-Limit Pacing Library (npm)}{npmjs.com/package/@iebraheem/pacekeeper}{https://www.npmjs.com/package/@iebraheem/pacekeeper}
+        {TypeScript, Node.js, Open Source, Concurrency}{Dec 2026}
+\begin{itemize}
+    \item Published \textbf{open-source npm package} that paces outgoing API calls under exact \textbf{rolling-window and
+          concurrency limits} per key, and pauses on \textbf{Retry-After} or an exhausted RateLimit / X-RateLimit quota.
+    \item Zero runtime dependencies; ESM and CommonJS with types for Node, Deno, Bun and browsers. \textbf{210 tests}
+          including property-based tests; released from CI with npm provenance.
+\end{itemize}
+\gap
+
 \project{db\_engine: SQL Database Engine}{github.com/i-ebraheem/db\_engine}{https://github.com/i-ebraheem/db_engine}
         {TypeScript, NestJS, Compiler Design, Database Internals}{Dec 2025}
 \begin{itemize}
@@ -208,9 +218,8 @@ Clean / Onion Architecture, Modular Monolith, Role-Based Access Control (RBAC)\\
 \project{UltraMacro: Education Management System}{github.com/i-ebraheem/UltraMacro}{https://github.com/i-ebraheem/UltraMacro}
         {Python, FastAPI, SQLAlchemy, Alembic, Pandas, PostgreSQL, pytest}{Feb 2024 -- Aug 2024}
 \begin{itemize}
-    \item Modular FastAPI backend for regulations, departments, divisions, courses and enrollments, with auto-registered
-          routers, Alembic migrations and pytest API tests.
-    \item \textbf{ETL pipeline} in Pandas that imports, cleans and loads academic records from spreadsheets.
+    \item Modular FastAPI backend for regulations, courses and enrollments with Alembic migrations and pytest API tests,
+          plus a Pandas \textbf{ETL pipeline} that imports and cleans academic records from spreadsheets.
 \end{itemize}
 
 % ---------------------------- Education ------------------------------
