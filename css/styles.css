@@ -275,7 +275,7 @@ strong { font-weight: 600; }
 
 .mini-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
 .mini-list li {
-    display: grid; grid-template-columns: 1fr auto; gap: 2px 16px;
+    display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; align-content: start;
     padding: 16px 0; border-top: 1px solid var(--line);
 }
 .mini-list a { font-family: var(--font-mono); font-size: .92rem; font-weight: 500; color: var(--ink); text-decoration: none; word-break: break-word; }
