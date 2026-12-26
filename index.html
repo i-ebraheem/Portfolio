@@ -179,17 +179,32 @@ ORDER BY age LIMIT 3;</code></pre>
                     <article class="project">
                         <div class="project-top">
                             <h3>pacekeeper</h3>
-                            <a class="project-link" href="https://www.npmjs.com/package/@iebraheem/pacekeeper" target="_blank" rel="noopener" aria-label="pacekeeper on npm">
+                            <a class="project-link" href="https://github.com/i-ebraheem/pacekeeper" target="_blank" rel="noopener" aria-label="pacekeeper on GitHub">
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                             </a>
                         </div>
-                        <p class="project-summary">Open-source npm package that paces outgoing API calls so a program stays under a service's rate limit instead of getting <code>429</code>s. Published as <a href="https://www.npmjs.com/package/@iebraheem/pacekeeper" target="_blank" rel="noopener"><code>@iebraheem/pacekeeper</code></a> (<a href="https://github.com/i-ebraheem/pacekeeper" target="_blank" rel="noopener">source</a>).</p>
+                        <p class="project-summary">Open-source library that paces outgoing API calls so a program stays under a service's rate limit instead of getting <code>429</code>s. Published for JavaScript on npm as <a href="https://www.npmjs.com/package/@iebraheem/pacekeeper" target="_blank" rel="noopener"><code>@iebraheem/pacekeeper</code></a> and for Python on PyPI as <a href="https://pypi.org/project/pacekeeper-py/" target="_blank" rel="noopener"><code>pacekeeper-py</code></a>.</p>
                         <ul class="project-points">
                             <li>Exact rolling-window and concurrency limits per key (usually per API host), with priorities, cancellation, per-call timeouts and bounded queues.</li>
-                            <li>Pauses a key on <code>Retry-After</code> or when <code>RateLimit</code> / <code>X-RateLimit-*</code> headers show the quota is used up. Built-in detectors for <code>fetch</code> and axios.</li>
-                            <li>Zero runtime dependencies, ESM + CommonJS with types, runs on Node, Deno, Bun and browsers. 210 tests including property-based tests, released from CI with npm provenance.</li>
+                            <li>Pauses a key on <code>Retry-After</code> or when <code>RateLimit</code> / <code>X-RateLimit-*</code> headers show the quota is used up. Built-in detectors for <code>fetch</code>, axios, httpx and aiohttp.</li>
+                            <li>No runtime dependencies in either version. Fully typed, covered by property-based tests, and released from CI. The JavaScript build runs on Node, Deno, Bun and browsers.</li>
                         </ul>
-                        <ul class="tags"><li>TypeScript</li><li>npm package</li><li>Rate limiting</li><li>Concurrency</li></ul>
+                        <ul class="tags"><li>TypeScript</li><li>Python</li><li>Rate limiting</li><li>Concurrency</li></ul>
+                    </article>
+                    <article class="project">
+                        <div class="project-top">
+                            <h3>go-eta</h3>
+                            <a class="project-link" href="https://github.com/i-ebraheem/go-eta" target="_blank" rel="noopener" aria-label="go-eta on GitHub">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                            </a>
+                        </div>
+                        <p class="project-summary">Go library for Egyptian Tax Authority e-invoices and e-receipts: building, signing, submitting and tracking them. Tested against a fake ETA server and official SDK samples, not yet against the live service.</p>
+                        <ul class="project-points">
+                            <li>Builds and validates documents, computes their taxes and signs invoices with CAdES-BES, from a <code>.pfx</code> file or a USB token through the Windows certificate store.</li>
+                            <li>Submission queue over the application's own tables records each attempt before sending and looks a document up before resending, so a lost answer doesn't lose track of it.</li>
+                            <li>Ships the fake ETA server as a package, so applications can test their integration offline. No CGO.</li>
+                        </ul>
+                        <ul class="tags"><li>Go</li><li>CAdES-BES</li><li>E-invoicing</li><li>API client</li></ul>
                     </article>
                     <article class="project">
                         <div class="project-top">
@@ -217,43 +232,38 @@ ORDER BY age LIMIT 3;</code></pre>
                         <ul class="project-points">
                             <li>Creates Jira issues from team templates with a matching Git branch, then appends new commits to each issue's <em>Work Done</em> section.</li>
                             <li>A per-issue reporting boundary means no commit is reported twice. Scheduled delivery to Google Chat supports cancel and undo.</li>
-                            <li>Uses only the Python standard library. The offline test suite runs against fake Jira and Chat services and real temporary Git repos.</li>
+                            <li>Almost no dependencies beyond the Python standard library. The offline test suite runs against fake Jira and Chat services and real temporary Git repos.</li>
                         </ul>
                         <ul class="tags"><li>Python</li><li>Jira API</li><li>Google Chat API</li><li>OAuth</li></ul>
                     </article>
                     <article class="project">
                         <div class="project-top">
-                            <h3>Pharma</h3>
-                            <a class="project-link" href="https://github.com/i-ebraheem/Pharma" target="_blank" rel="noopener" aria-label="Pharma on GitHub">
+                            <h3>go-licensing</h3>
+                            <a class="project-link" href="https://github.com/i-ebraheem/go-licensing" target="_blank" rel="noopener" aria-label="go-licensing on GitHub">
                                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                             </a>
                         </div>
-                        <p class="project-summary">Pharmacy management API covering the whole flow, from suppliers and incoming stock to customer orders and payments.</p>
+                        <p class="project-summary">Go library for selling an application per customer, offline: signed licence files, machine binding, trials and the rules for what a customer may still do.</p>
                         <ul class="project-points">
-                            <li>4-layer Onion Architecture (Domain, Application, Infrastructure, API) with repositories, unit of work and the specification pattern.</li>
-                            <li>DTOs, mappers and validation keep the API contract separate from the domain model.</li>
-                            <li>Relational model designed up front (ERD). Persisted with EF Core on PostgreSQL, with cookie-based authentication and authorization.</li>
+                            <li>Ed25519-signed licence files that can be locked to a machine, with support for a backup key if the main one is lost or leaked.</li>
+                            <li>Trial, subscription and support periods that step down to read-only and then export-only, and gain nothing from turning the clock back.</li>
+                            <li>Uses only the Go standard library. Online activation and a seller-side licence server are optional packages.</li>
                         </ul>
-                        <ul class="tags"><li>.NET 8</li><li>ASP.NET Core</li><li>EF Core</li><li>PostgreSQL</li></ul>
-                    </article>
-                    <article class="project">
-                        <div class="project-top">
-                            <h3>UltraMacro</h3>
-                            <a class="project-link" href="https://github.com/i-ebraheem/UltraMacro" target="_blank" rel="noopener" aria-label="UltraMacro on GitHub">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                            </a>
-                        </div>
-                        <p class="project-summary">Education management system that tracks every student from registration to graduation.</p>
-                        <ul class="project-points">
-                            <li>Models regulations, departments, divisions, courses and enrollments across 10 related tables.</li>
-                            <li>ETL pipeline built with Pandas imports, cleans and loads academic records from spreadsheets.</li>
-                            <li>App-based modular FastAPI structure with auto-registered routers, sync and async SQLAlchemy clients, Alembic migrations and pytest API tests.</li>
-                        </ul>
-                        <ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>Pandas</li></ul>
+                        <ul class="tags"><li>Go</li><li>Ed25519</li><li>Licensing</li><li>Standard library</li></ul>
                     </article>
                 </div>
-                <h3 class="subhead">Templates &amp; tooling</h3>
+                <h3 class="subhead">More projects</h3>
                 <ul class="mini-list">
+                    <li>
+                        <a href="https://github.com/i-ebraheem/UltraMacro" target="_blank" rel="noopener">UltraMacro</a>
+                        <p>Education management system: a modular FastAPI backend with async SQLAlchemy, Alembic migrations, and a Pandas ETL pipeline that imports academic records from spreadsheets.</p>
+                        <span>Python</span>
+                    </li>
+                    <li>
+                        <a href="https://github.com/i-ebraheem/Pharma" target="_blank" rel="noopener">Pharma</a>
+                        <p>Pharmacy management API in 4-layer Onion Architecture on ASP.NET Core and EF Core, from suppliers and stock to customer orders and payments.</p>
+                        <span>C#</span>
+                    </li>
                     <li>
                         <a href="https://github.com/i-ebraheem/dotnet-modular-monolith-template" target="_blank" rel="noopener">dotnet-modular-monolith-template</a>
                         <p>ASP.NET Core modular monolith starter with a DbContext per module, JWT with refresh tokens, Argon2 hashing and CLI commands for migrations.</p>
