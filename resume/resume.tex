@@ -177,13 +177,21 @@ Clean / Onion Architecture, Modular Monolith, Role-Based Access Control (RBAC)\\
 % ---------------------------- Projects -------------------------------
 \section{Projects}
 
-\project{pacekeeper: Rate-Limit Pacing Library (npm)}{npmjs.com/package/@iebraheem/pacekeeper}{https://www.npmjs.com/package/@iebraheem/pacekeeper}
-        {TypeScript, Node.js, Open Source, Concurrency}{Dec 2026}
+\project{pacekeeper: Rate-Limit Pacing Library (npm, PyPI)}{github.com/i-ebraheem/pacekeeper}{https://github.com/i-ebraheem/pacekeeper}
+        {TypeScript, Python, asyncio, Open Source, Concurrency}{Dec 2026}
 \begin{itemize}
-    \item Published \textbf{open-source npm package} that paces outgoing API calls under exact \textbf{rolling-window and
-          concurrency limits} per key, and pauses on \textbf{Retry-After} or an exhausted RateLimit / X-RateLimit quota.
-    \item Zero runtime dependencies; ESM and CommonJS with types for Node, Deno, Bun and browsers. \textbf{210 tests}
-          including property-based tests; released from CI with npm provenance.
+    \item Published \textbf{open-source npm and PyPI packages} that pace outgoing API calls under exact \textbf{rolling-window
+          and concurrency limits} per key, and pause on \textbf{Retry-After} or an exhausted RateLimit / X-RateLimit quota.
+    \item No runtime dependencies in either version; fully typed, with \textbf{property-based tests} and CI releases.
+\end{itemize}
+\gap
+
+\project{go-eta: Egyptian E-Invoicing Library}{github.com/i-ebraheem/go-eta}{https://github.com/i-ebraheem/go-eta}
+        {Go, CAdES-BES, Digital Signatures, REST API Client}{Dec 2026}
+\begin{itemize}
+    \item Go library that builds, validates, \textbf{signs (CAdES-BES)} and submits Egyptian Tax Authority e-invoices and
+          e-receipts, with a \textbf{submission queue} that looks a document up before resending it.
+    \item Tested against its own fake ETA server and official SDK samples, not yet against the live service.
 \end{itemize}
 \gap
 
@@ -200,30 +208,25 @@ Clean / Onion Architecture, Modular Monolith, Role-Based Access Control (RBAC)\\
 \project{worklog-relay: Git-to-Jira Reporting CLI}{github.com/i-ebraheem/worklog-relay}{https://github.com/i-ebraheem/worklog-relay}
         {Python, Jira Cloud API, Google Chat API, OAuth 2.0}{Dec 2026}
 \begin{itemize}
-    \item Turns pushed Git commits into \textbf{Jira issue updates} and a scheduled \textbf{Google Chat} summary. Creates
-          issues from team templates together with matching branches.
+    \item Turns pushed Git commits into \textbf{Jira issue updates} and a scheduled \textbf{Google Chat} summary; creates
+          issues and branches.
     \item A per-issue reporting boundary guarantees \textbf{no commit is reported twice}. Delivery is scheduled through the
           OS scheduler and supports cancel and undo.
-    \item Python standard library only, with an \textbf{offline test suite} using fake Jira and Chat services and real
-          temporary Git repositories.
 \end{itemize}
 \gap
 
 \project{Pharma: Pharmacy Management API}{github.com/i-ebraheem/Pharma}{https://github.com/i-ebraheem/Pharma}
         {C\#, .NET 8, ASP.NET Core Web API, EF Core, PostgreSQL}{Aug 2024 -- Jan 2025}
 \begin{itemize}
-    \item 4-layer \textbf{Onion Architecture} (Domain, Application, Infrastructure, API) with repository, unit-of-work and
-          specification patterns, DTO mapping and validation.
-    \item Covers suppliers, incoming stock, inventory, customer orders and payments, with cookie-based authentication and
-          authorization.
+    \item 4-layer \textbf{Onion Architecture} with repository, unit-of-work and specification patterns for
+          stock, orders and payments.
 \end{itemize}
 \gap
 
 \project{UltraMacro: Education Management System}{github.com/i-ebraheem/UltraMacro}{https://github.com/i-ebraheem/UltraMacro}
         {Python, FastAPI, SQLAlchemy, Alembic, Pandas, PostgreSQL, pytest}{Feb 2024 -- Aug 2024}
 \begin{itemize}
-    \item Modular FastAPI backend for regulations, courses and enrollments with Alembic migrations and pytest API tests,
-          plus a Pandas \textbf{ETL pipeline} that imports and cleans academic records from spreadsheets.
+    \item Modular FastAPI backend with a Pandas \textbf{ETL pipeline} that imports academic records from spreadsheets.
 \end{itemize}
 
 % ---------------------------- Education ------------------------------
@@ -234,8 +237,8 @@ Clean / Onion Architecture, Modular Monolith, Role-Based Access Control (RBAC)\\
 % ---------------------------- Achievements ---------------------------
 \section{Achievements}
 \begin{itemize}
-    \item \textbf{Egyptian Collegiate Programming Contest (ECPC) 2023:} 8th in university ranking, 51st overall on contest day.
-    \item \textbf{Egyptian Collegiate Programming Contest (ECPC) 2022:} 10th in university ranking, 63rd overall on contest day.
+    \item \textbf{Egyptian Collegiate Programming Contest (ECPC):} 8th in university, 51st on contest day (2023);
+          10th, 63rd (2022).
     \item \textbf{Smart Government Hackathon 2023}, Benha University: Finalist, 4th place (Smart Authentication track).
 \end{itemize}
 
